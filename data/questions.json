@@ -1,0 +1,620 @@
+[
+  {
+    "id": "core-001",
+    "category": "Core PSP Concepts",
+    "difficulty": "basic",
+    "term": "PSP (Patient Support Program)",
+    "question": "What is a Patient Support Program (PSP) in the Canadian specialty pharma context?",
+    "options": [
+      "A manufacturer-funded program that helps patients start and stay on a specific therapy (reimbursement navigation, financial help, nursing, adherence support)",
+      "A provincial government program that covers all specialty drugs for low-income patients",
+      "A hospital department that dispenses oncology drugs to inpatients",
+      "An insurer's internal team that reviews prior authorization requests"
+    ],
+    "answer": 0,
+    "explanation": "PSPs are funded by the drug manufacturer (often run by a third-party service provider such as a hub) and are usually brand-specific. Typical services: enrollment, benefits investigation, reimbursement navigation, bridging/compassionate supply, copay help, nursing/injection training, infusion booking and adherence follow-up."
+  },
+  {
+    "id": "core-002",
+    "category": "Core PSP Concepts",
+    "difficulty": "basic",
+    "term": "Bridging",
+    "question": "What does 'bridging' mean in a PSP?",
+    "options": [
+      "Switching a patient from an originator biologic to a biosimilar",
+      "Temporary drug supply (usually manufacturer-funded) given while the patient's coverage decision is still pending, so therapy can start without delay",
+      "Transferring a patient's file from one pharmacy to another",
+      "Permanent free drug for patients who will never get coverage"
+    ],
+    "answer": 1,
+    "explanation": "Bridging covers the gap between the prescription and the payer's decision (e.g., a private insurer prior authorization or a provincial special authorization). It is time-limited and ends when coverage is approved — or transitions to another option if coverage is denied."
+  },
+  {
+    "id": "core-003",
+    "category": "Core PSP Concepts",
+    "difficulty": "basic",
+    "term": "Compassionate supply",
+    "question": "How does 'compassionate' supply differ from bridging?",
+    "options": [
+      "They are the same thing with different names",
+      "Compassionate supply is only for clinical trial patients",
+      "Compassionate supply is no-cost drug for patients who have no coverage option (or were denied after appeals), usually longer-term and subject to eligibility re-assessment; bridging is short-term while coverage is pending",
+      "Compassionate supply is paid by the provincial plan, bridging is paid by the insurer"
+    ],
+    "answer": 2,
+    "explanation": "Bridging = 'waiting for a decision'. Compassionate = 'there is no realistic coverage path'. Programs usually require proof that coverage options were exhausted and re-check eligibility periodically."
+  },
+  {
+    "id": "core-004",
+    "category": "Core PSP Concepts",
+    "difficulty": "basic",
+    "term": "Copay assistance",
+    "question": "What does copay (co-payment) assistance cover?",
+    "options": [
+      "The full drug cost before the insurer is billed",
+      "The patient's out-of-pocket portion (copay, coinsurance and/or deductible) left after the primary payer(s) have paid",
+      "The pharmacy's dispensing fee only",
+      "The infusion clinic's nursing fees"
+    ],
+    "answer": 1,
+    "explanation": "Copay assistance is the 'last payer': insurer(s) adjudicate first, then the manufacturer program covers some or all of what the patient would otherwise pay, often up to an annual maximum."
+  },
+  {
+    "id": "core-005",
+    "category": "Core PSP Concepts",
+    "difficulty": "intermediate",
+    "term": "Backbilling",
+    "question": "In a PSP workflow, what is 'backbilling'?",
+    "options": [
+      "Charging the patient later for doses they received during bridging",
+      "Re-submitting claims to the payer retroactively, once coverage is approved with an effective date that covers doses already supplied (e.g., during bridging), so the program/manufacturer is reimbursed",
+      "Billing the manufacturer for pharmacy overhead at year-end",
+      "Correcting a rejected claim with a new DIN"
+    ],
+    "answer": 1,
+    "explanation": "If an approval's effective date reaches back to cover doses already given, those claims can be billed to the payer retroactively. Whether this is allowed, and how far back, depends on the payer and the program contract — always check the program's SOP."
+  },
+  {
+    "id": "core-006",
+    "category": "Core PSP Concepts",
+    "difficulty": "basic",
+    "term": "Hub model",
+    "question": "What is a 'hub' in a specialty PSP?",
+    "options": [
+      "The central warehouse where drugs are stored",
+      "A single point of contact that coordinates enrollment, reimbursement, pharmacy, infusion booking and follow-up for the patient and prescriber",
+      "The provincial ministry office that approves exceptional access requests",
+      "The manufacturer's sales team"
+    ],
+    "answer": 1,
+    "explanation": "The hub ties the stakeholders together (patient, prescriber, payer, pharmacy, infusion clinic, manufacturer) so the patient has one coordinator instead of many separate calls."
+  },
+  {
+    "id": "core-007",
+    "category": "Core PSP Concepts",
+    "difficulty": "intermediate",
+    "term": "Benefits investigation (BI / BV)",
+    "question": "What is the purpose of a benefits investigation (benefits verification)?",
+    "options": [
+      "To check whether the patient qualifies for a clinical trial",
+      "To find out what coverage the patient has (private, public, both), whether the drug is listed, what criteria/forms apply, and the expected out-of-pocket cost",
+      "To audit the pharmacy's dispensing records",
+      "To calculate the patient's PDC"
+    ],
+    "answer": 1,
+    "explanation": "BI is usually one of the first steps after enrollment. Its output drives the next steps: submit a PA/special authorization, start bridging, set up copay help or move to compassionate."
+  },
+  {
+    "id": "core-008",
+    "category": "Core PSP Concepts",
+    "difficulty": "intermediate",
+    "question": "A patient's private insurer denies coverage. The prescriber believes the patient meets the criteria. What is the most typical next step?",
+    "options": [
+      "Close the file immediately",
+      "Move the patient straight to compassionate supply for life",
+      "Review the denial reason, gather missing clinical info and submit an appeal (while checking other coverage such as a public plan or secondary insurer); bridging may continue per program rules",
+      "Ask the patient to pay full price"
+    ],
+    "answer": 2,
+    "explanation": "Denials are often due to missing information or unmet step-therapy criteria. Appeals and other payers are normally exhausted before compassionate supply is considered."
+  },
+  {
+    "id": "pay-001",
+    "category": "Reimbursement & Coverage",
+    "difficulty": "basic",
+    "term": "Prior authorization (PA)",
+    "question": "What is a prior authorization (PA) / special authorization?",
+    "options": [
+      "A prescription renewal",
+      "A payer's requirement that the prescriber submit clinical information and get approval before the drug is covered",
+      "A pharmacist's permission to substitute a generic",
+      "A patient's consent to share data with the manufacturer"
+    ],
+    "answer": 1,
+    "explanation": "Most specialty drugs need PA. Private insurers use their own forms; public plans have their own processes (e.g., BC Special Authority, Ontario EAP)."
+  },
+  {
+    "id": "pay-002",
+    "category": "Reimbursement & Coverage",
+    "difficulty": "intermediate",
+    "term": "Coordination of benefits (COB)",
+    "question": "A patient has coverage through their own employer and through their spouse's employer. What is coordination of benefits?",
+    "options": [
+      "Choosing whichever plan pays more and ignoring the other",
+      "Billing the primary plan first, then submitting the remaining amount to the secondary plan",
+      "Splitting every claim 50/50",
+      "Billing the provincial plan first in every case"
+    ],
+    "answer": 1,
+    "explanation": "The patient's own plan is generally primary and the spouse's plan secondary. Combined with a public plan and a copay program, a single claim can have several payers in a set order."
+  },
+  {
+    "id": "pay-003",
+    "category": "Reimbursement & Coverage",
+    "difficulty": "basic",
+    "term": "Deductible vs. coinsurance",
+    "question": "What is the difference between a deductible and coinsurance?",
+    "options": [
+      "A deductible is a fixed amount the patient pays before the plan starts paying; coinsurance is the percentage the patient pays after that",
+      "They mean the same thing",
+      "A deductible is paid by the manufacturer; coinsurance by the insurer",
+      "Coinsurance is paid once per year; a deductible is paid per claim"
+    ],
+    "answer": 0,
+    "explanation": "Example: $500 annual deductible, then 20% coinsurance. On expensive specialty drugs even a 20% share can be thousands of dollars, which is why copay programs exist."
+  },
+  {
+    "id": "pay-004",
+    "category": "Reimbursement & Coverage",
+    "difficulty": "intermediate",
+    "term": "Step therapy",
+    "question": "What does a 'step therapy' requirement mean?",
+    "options": [
+      "The dose must be increased step by step",
+      "The patient must try (and fail or not tolerate) one or more preferred, usually cheaper, drugs before the payer will cover the requested drug",
+      "The patient must see three specialists",
+      "Coverage is approved in monthly steps"
+    ],
+    "answer": 1,
+    "explanation": "PA forms often ask for prior treatments, dates and reasons for stopping. Missing step-therapy history is a common denial reason."
+  },
+  {
+    "id": "pay-005",
+    "category": "Reimbursement & Coverage",
+    "difficulty": "intermediate",
+    "term": "Pooling / annual maximum",
+    "question": "Why do PSP teams check a private plan's annual or lifetime maximum?",
+    "options": [
+      "It decides how often the patient can refill",
+      "A high-cost drug can exhaust the plan's maximum mid-year, leaving the patient uncovered and needing another payer or program support",
+      "It determines the dispensing fee",
+      "It is only relevant for dental claims"
+    ],
+    "answer": 1,
+    "explanation": "Hitting a plan maximum is a coverage event the program needs to anticipate (e.g., move to a public plan such as Trillium in Ontario, or other program support)."
+  },
+  {
+    "id": "pub-001",
+    "category": "Canadian Public Plans & Payers",
+    "difficulty": "basic",
+    "term": "Ontario EAP",
+    "question": "What is Ontario's Exceptional Access Program (EAP)?",
+    "options": [
+      "A program for drugs that are not on the ODB Formulary, reviewed case by case against set criteria",
+      "Ontario's program for new immigrants",
+      "A copay program run by manufacturers",
+      "A hospital-only drug program"
+    ],
+    "answer": 0,
+    "explanation": "Many specialty drugs in Ontario are funded through EAP, with drug-specific clinical criteria submitted by the prescriber."
+  },
+  {
+    "id": "pub-002",
+    "category": "Canadian Public Plans & Payers",
+    "difficulty": "intermediate",
+    "term": "Trillium Drug Program",
+    "question": "Who is Ontario's Trillium Drug Program designed for?",
+    "options": [
+      "Only seniors 65+",
+      "Ontario residents with high prescription costs relative to household income, who pay an income-based deductible",
+      "Only patients under 25",
+      "First Nations and Inuit patients"
+    ],
+    "answer": 1,
+    "explanation": "Trillium has an annual deductible based on household income, paid in quarterly instalments. It can act as primary or secondary to private coverage. Check current rules — program details change."
+  },
+  {
+    "id": "pub-003",
+    "category": "Canadian Public Plans & Payers",
+    "difficulty": "basic",
+    "term": "RAMQ",
+    "question": "Which statement about Quebec drug coverage is correct?",
+    "options": [
+      "Quebec has no public drug plan",
+      "Quebec residents who have access to a private group plan (e.g., through work) are generally required to join it; RAMQ's public plan covers those without access to private coverage",
+      "All Quebec residents must use RAMQ only",
+      "Private insurers in Quebec cannot cover specialty drugs"
+    ],
+    "answer": 1,
+    "explanation": "Quebec's universal prescription drug insurance is a public-private model. Quebec also uses INESSS (not CDA-AMC) for drug listing recommendations."
+  },
+  {
+    "id": "pub-004",
+    "category": "Canadian Public Plans & Payers",
+    "difficulty": "basic",
+    "term": "NIHB",
+    "question": "What is NIHB?",
+    "options": [
+      "National Infusion Health Board",
+      "Non-Insured Health Benefits — the federal program covering eligible First Nations and Inuit for drugs and other health benefits not covered elsewhere",
+      "A private insurer",
+      "A Health Canada adverse event database"
+    ],
+    "answer": 1,
+    "explanation": "NIHB is a federal payer (Indigenous Services Canada), with its own formulary and PA process."
+  },
+  {
+    "id": "pub-005",
+    "category": "Canadian Public Plans & Payers",
+    "difficulty": "basic",
+    "term": "BC Special Authority",
+    "question": "In British Columbia, what is 'Special Authority'?",
+    "options": [
+      "BC PharmaCare's approval process that grants coverage for certain drugs when criteria are met",
+      "A police permit for controlled substances",
+      "A private insurer in BC",
+      "The BC biosimilar switching deadline"
+    ],
+    "answer": 0,
+    "explanation": "It plays a similar role to Ontario EAP: prescriber submits a request against drug-specific criteria."
+  },
+  {
+    "id": "pub-006",
+    "category": "Canadian Public Plans & Payers",
+    "difficulty": "basic",
+    "question": "Which of these is NOT a private payer/insurer or PBM commonly seen in Canadian PSP work?",
+    "options": [
+      "Sun Life",
+      "Manulife",
+      "Green Shield",
+      "Health Canada"
+    ],
+    "answer": 3,
+    "explanation": "Health Canada is the federal regulator (market authorization, safety). It does not pay for drugs. Others: Canada Life, Desjardins, Blue Cross plans, Express Scripts Canada, TELUS Health (adjudication)."
+  },
+  {
+    "id": "mkt-001",
+    "category": "Market Access Pathway",
+    "difficulty": "intermediate",
+    "question": "What is the typical order of steps for a new drug to reach public coverage in Canada (outside Quebec)?",
+    "options": [
+      "pCPA negotiation → Health Canada approval → CDA-AMC review → provincial listing",
+      "Health Canada approval (NOC) → CDA-AMC reimbursement recommendation → pCPA negotiation → provincial listing",
+      "Provincial listing → Health Canada approval → pCPA",
+      "CDA-AMC review → Health Canada approval → private insurer listing"
+    ],
+    "answer": 1,
+    "explanation": "Health Canada decides if a drug can be sold; CDA-AMC (formerly CADTH) recommends whether/how it should be reimbursed; pCPA negotiates price with the manufacturer on behalf of public plans; each province then lists it. PSPs are often busiest in the gap before public listing."
+  },
+  {
+    "id": "mkt-002",
+    "category": "Market Access Pathway",
+    "difficulty": "basic",
+    "term": "DIN",
+    "question": "What is a DIN?",
+    "options": [
+      "Drug Identification Number — the 8-digit number Health Canada assigns to a drug product marketed in Canada",
+      "Doctor Identification Number",
+      "Daily Infusion Number",
+      "Dispensing Invoice Number"
+    ],
+    "answer": 0,
+    "explanation": "Claims are adjudicated by DIN, so the DIN (strength/format) matters for coverage and backbilling."
+  },
+  {
+    "id": "mkt-003",
+    "category": "Market Access Pathway",
+    "difficulty": "intermediate",
+    "term": "Special Access Program (SAP)",
+    "question": "How is Health Canada's Special Access Program (SAP) different from PSP compassionate supply?",
+    "options": [
+      "There is no difference",
+      "SAP lets practitioners request drugs that are NOT marketed/approved in Canada for serious conditions; compassionate supply in a PSP is free product of an already-marketed drug",
+      "SAP is a copay program",
+      "SAP only applies to vaccines"
+    ],
+    "answer": 1,
+    "explanation": "A common confusion. SAP is a regulatory access route; compassionate PSP supply is a manufacturer financial-support decision."
+  },
+  {
+    "id": "mkt-004",
+    "category": "Market Access Pathway",
+    "difficulty": "intermediate",
+    "term": "Biosimilar transition policy",
+    "question": "Several provinces (e.g., BC, Alberta, Ontario) have biosimilar transition policies. What do they generally require?",
+    "options": [
+      "Patients on certain originator biologics move to a biosimilar by a deadline to keep public coverage, with limited exceptions",
+      "All biologics are delisted",
+      "Biosimilars are only covered for children",
+      "Patients must pay the price difference forever"
+    ],
+    "answer": 0,
+    "explanation": "These policies create big operational waves for PSPs and infusion clinics (re-enrollment, new PA, new infusion schedules). Check each province's current policy and exemptions."
+  },
+  {
+    "id": "wf-001",
+    "category": "Workflow & Operations",
+    "difficulty": "basic",
+    "question": "What is usually the FIRST step when a new patient is referred to a PSP?",
+    "options": [
+      "Ship the drug",
+      "Enrollment — receive the enrollment form and the patient's consent to share information with the program",
+      "Book an infusion",
+      "Backbill the insurer"
+    ],
+    "answer": 1,
+    "explanation": "Without a completed enrollment and valid consent, the program cannot contact insurers or share patient information with partners."
+  },
+  {
+    "id": "wf-002",
+    "category": "Workflow & Operations",
+    "difficulty": "intermediate",
+    "question": "Put this typical new-patient flow in order: (A) Benefits investigation, (B) Enrollment & consent, (C) PA submission / bridging decision, (D) First dose (dispense or infusion), (E) Ongoing adherence follow-up",
+    "options": [
+      "A → B → C → D → E",
+      "B → A → C → D → E",
+      "B → C → A → E → D",
+      "C → B → A → D → E"
+    ],
+    "answer": 1,
+    "explanation": "Enroll → investigate benefits → submit for coverage (bridge if needed) → start therapy → follow up. Real programs loop back (e.g., renewal, appeals)."
+  },
+  {
+    "id": "wf-003",
+    "category": "Workflow & Operations",
+    "difficulty": "intermediate",
+    "term": "Renewal / re-authorization",
+    "question": "A patient's coverage approval expires after 12 months. Why do PSP teams track this proactively?",
+    "options": [
+      "They don't need to — coverage renews automatically",
+      "Renewals often need updated clinical info (e.g., response to therapy); a missed renewal causes claim rejections and gaps in therapy",
+      "To end the patient's enrollment",
+      "To switch to compassionate supply"
+    ],
+    "answer": 1,
+    "explanation": "Expiring authorizations are a classic cause of therapy interruptions — a good candidate for reminders, dashboards and risk models."
+  },
+  {
+    "id": "wf-004",
+    "category": "Workflow & Operations",
+    "difficulty": "advanced",
+    "question": "Coverage is approved, effective from the date the PA was submitted. The patient received two bridging doses after that date. What should the team consider?",
+    "options": [
+      "Nothing; bridging doses are always written off",
+      "Whether those bridging doses can be backbilled to the payer under the approval's effective date and the program's rules, then transition the patient to paid claims",
+      "Charge the patient for the two doses",
+      "Restart bridging for another 6 months"
+    ],
+    "answer": 1,
+    "explanation": "This is exactly the backbilling use case. Payer rules (claim submission windows) and the manufacturer contract decide what is allowed."
+  },
+  {
+    "id": "wf-005",
+    "category": "Workflow & Operations",
+    "difficulty": "basic",
+    "term": "Case manager / reimbursement specialist",
+    "question": "What does a reimbursement specialist typically do in a PSP?",
+    "options": [
+      "Administer infusions",
+      "Investigate coverage, prepare/submit PA and appeals, and coordinate payers and financial-assistance options",
+      "Manufacture the drug",
+      "Set provincial drug prices"
+    ],
+    "answer": 1,
+    "explanation": "Nurses handle clinical/education tasks; reimbursement specialists handle payer navigation; pharmacies dispense; coordinators/case managers keep everything moving."
+  },
+  {
+    "id": "pv-001",
+    "category": "Pharmacovigilance & Compliance",
+    "difficulty": "basic",
+    "term": "Adverse event (AE)",
+    "question": "During a routine call, a patient mentions they had a bad headache after their last dose. What should a PSP agent do?",
+    "options": [
+      "Ignore it unless the patient asks for help",
+      "Capture it as a potential adverse event and report it to the manufacturer's pharmacovigilance team within the program's required timeline (often 1 business day)",
+      "Tell the patient to stop the drug",
+      "Report it only if it is serious"
+    ],
+    "answer": 1,
+    "explanation": "Any AE — serious or not, expected or not — is reported per the program's PV agreement. Agents don't assess causality; they capture and forward. Exact timelines come from each program's contract/SOP."
+  },
+  {
+    "id": "pv-002",
+    "category": "Pharmacovigilance & Compliance",
+    "difficulty": "intermediate",
+    "question": "What are the four minimum elements of a valid adverse event report?",
+    "options": [
+      "Patient name, address, phone, DIN",
+      "An identifiable patient, an identifiable reporter, a suspect product, and an adverse event/outcome",
+      "Date, time, pharmacy, insurer",
+      "Diagnosis, lab results, dose, prescriber licence number"
+    ],
+    "answer": 1,
+    "explanation": "These are the standard ICH minimum criteria. 'Identifiable' does not require a full name (e.g., age/sex/initials can be enough)."
+  },
+  {
+    "id": "pv-003",
+    "category": "Pharmacovigilance & Compliance",
+    "difficulty": "intermediate",
+    "question": "Which of these could also be a reportable 'special situation' in PV, even without harm?",
+    "options": [
+      "A patient asking about their delivery date",
+      "Pregnancy exposure, overdose/medication error, off-label use, or lack of effect",
+      "A change of address",
+      "An insurance denial"
+    ],
+    "answer": 1,
+    "explanation": "Programs typically require these to be reported too. When in doubt, report."
+  },
+  {
+    "id": "pv-004",
+    "category": "Pharmacovigilance & Compliance",
+    "difficulty": "intermediate",
+    "term": "Privacy (PIPEDA / PHIPA)",
+    "question": "Why is patient consent at enrollment so important in a PSP?",
+    "options": [
+      "It is optional paperwork",
+      "Privacy laws (e.g., PIPEDA federally, PHIPA in Ontario) require a lawful basis to collect, use and share personal health information with insurers, pharmacies, clinics and the manufacturer",
+      "It lets the manufacturer market other products to the patient",
+      "It replaces the prescription"
+    ],
+    "answer": 1,
+    "explanation": "Consent scope matters — e.g., whether de-identified data can be used for analytics. Relevant for any data/ML work on PSP data."
+  },
+  {
+    "id": "pv-005",
+    "category": "Pharmacovigilance & Compliance",
+    "difficulty": "advanced",
+    "question": "A manufacturer asks for a weekly report of PSP patients by prescriber, including patient names, to plan sales visits. What is the concern?",
+    "options": [
+      "No concern; the manufacturer funds the program",
+      "Sharing identifiable patient data beyond the consented purpose, and using a support program for promotion, raises privacy and compliance issues; aggregated/de-identified reporting per the contract is the norm",
+      "Only that weekly is too frequent",
+      "Only that the file is too large"
+    ],
+    "answer": 1,
+    "explanation": "PSPs keep a firewall between patient-level data and commercial/sales activity. Innovative Medicines Canada's Code of Ethical Practices also guides this."
+  },
+  {
+    "id": "inf-001",
+    "category": "Specialty Pharmacy & Infusion",
+    "difficulty": "basic",
+    "term": "INVIVA",
+    "question": "What is INVIVA within McKesson Canada?",
+    "options": [
+      "A private insurer",
+      "McKesson Canada's network of private infusion clinics where nurses give specialty and biologic therapies (IV, SC, IM)",
+      "A provincial drug plan",
+      "An adherence app"
+    ],
+    "answer": 1,
+    "explanation": "INVIVA clinics work alongside patients, doctors and McKesson SPS Pharmacy. The network is accredited by Accreditation Canada, including for oncology."
+  },
+  {
+    "id": "inf-002",
+    "category": "Specialty Pharmacy & Infusion",
+    "difficulty": "basic",
+    "term": "Cold chain",
+    "question": "Most biologics must be stored in a 'cold chain'. What is the usual storage range for refrigerated biologics?",
+    "options": [
+      "-20 °C to -10 °C",
+      "2 °C to 8 °C",
+      "15 °C to 25 °C",
+      "Any temperature as long as it's dark"
+    ],
+    "answer": 1,
+    "explanation": "Temperature excursions during shipping/storage must be documented and may make product unusable — a real cost and scheduling risk."
+  },
+  {
+    "id": "inf-003",
+    "category": "Specialty Pharmacy & Infusion",
+    "difficulty": "intermediate",
+    "question": "For an infused drug, what usually has to line up before an infusion appointment can go ahead?",
+    "options": [
+      "Only the patient's availability",
+      "Valid prescription/order, confirmed coverage or bridging, drug delivered to the clinic (cold chain), and a booked chair/nurse",
+      "Only the drug delivery",
+      "Only insurer approval"
+    ],
+    "answer": 1,
+    "explanation": "Infusion coordination is a multi-party dependency chain: prescriber → payer → pharmacy → clinic. A delay anywhere means a rescheduled appointment."
+  },
+  {
+    "id": "inf-004",
+    "category": "Specialty Pharmacy & Infusion",
+    "difficulty": "intermediate",
+    "term": "Specialty pharmacy",
+    "question": "What makes a 'specialty pharmacy' different from a typical retail pharmacy?",
+    "options": [
+      "It only sells over-the-counter products",
+      "It focuses on high-cost, complex therapies (often biologics) that need special handling, payer coordination and clinical follow-up, and often delivers to the patient or clinic",
+      "It doesn't need a pharmacist",
+      "It is always hospital-owned"
+    ],
+    "answer": 1,
+    "explanation": "McKesson SPS Pharmacy is McKesson Canada's specialty pharmacy, working with PSPs and INVIVA clinics."
+  },
+  {
+    "id": "adh-001",
+    "category": "Adherence & Analytics",
+    "difficulty": "basic",
+    "term": "PDC (Proportion of Days Covered)",
+    "question": "How is PDC (Proportion of Days Covered) calculated?",
+    "options": [
+      "Number of refills ÷ 12",
+      "Days in the period covered by medication supply ÷ days in the period (overlaps adjusted, not double-counted)",
+      "Total days' supply ÷ number of claims",
+      "Days on therapy ÷ 365, always"
+    ],
+    "answer": 1,
+    "explanation": "PDC caps at 100% and handles overlapping fills by shifting them forward. It is considered more conservative than MPR."
+  },
+  {
+    "id": "adh-002",
+    "category": "Adherence & Analytics",
+    "difficulty": "basic",
+    "question": "What PDC threshold is most commonly used to label a patient 'adherent'?",
+    "options": [
+      "≥ 50%",
+      "≥ 80%",
+      "≥ 95%",
+      "100%"
+    ],
+    "answer": 1,
+    "explanation": "80% is the standard cut-off for most chronic therapies (some disease areas, e.g., HIV, use higher thresholds)."
+  },
+  {
+    "id": "adh-003",
+    "category": "Adherence & Analytics",
+    "difficulty": "intermediate",
+    "term": "MPR vs. PDC",
+    "question": "Why is MPR (Medication Possession Ratio) often criticized compared to PDC?",
+    "options": [
+      "MPR can exceed 100% when fills overlap, which can overstate adherence",
+      "MPR can't be computed from claims data",
+      "MPR ignores days' supply",
+      "MPR is only for infused drugs"
+    ],
+    "answer": 0,
+    "explanation": "MPR = sum of days' supply ÷ days in period, so early refills push it over 100%. PDC counts each day once."
+  },
+  {
+    "id": "adh-004",
+    "category": "Adherence & Analytics",
+    "difficulty": "advanced",
+    "question": "When measuring adherence for an infused biologic given every 8 weeks, what is a common pitfall?",
+    "options": [
+      "Using days' supply = 1 for each infusion, which makes PDC look terrible; the dosing interval should define days covered",
+      "Infused drugs can't have adherence",
+      "Using the patient's birth date",
+      "Counting only weekends"
+    ],
+    "answer": 0,
+    "explanation": "For infusions and long-interval injectables, 'days covered' should reflect the dosing schedule (e.g., 56 days per q8w dose). Get this wrong and the model learns noise."
+  },
+  {
+    "id": "adh-005",
+    "category": "Adherence & Analytics",
+    "difficulty": "intermediate",
+    "term": "Discontinuation vs. non-adherence",
+    "question": "What is the difference between discontinuation and non-adherence?",
+    "options": [
+      "No difference",
+      "Non-adherence = taking the drug irregularly (gaps, late refills); discontinuation = stopping therapy entirely (e.g., a gap longer than a set grace period, or a documented stop)",
+      "Discontinuation is only when the doctor stops the drug",
+      "Non-adherence only applies to oral drugs"
+    ],
+    "answer": 1,
+    "explanation": "Analytics should separate them: a clinically planned stop (switch, remission, adverse event) is not 'non-adherence' and shouldn't be scored as a failure."
+  }
+]
