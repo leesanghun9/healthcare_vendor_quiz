@@ -24,7 +24,7 @@ The first two commands are one-time setup. The app usually opens at http://local
 
 On Windows, use `.venv\Scripts\pip` and `.venv\Scripts\streamlit`.
 
-If you see `The type argument to st.button must be "primary" or "secondary"`, an older Streamlit is running (for example, Anaconda's). Use the `.venv/bin/streamlit` command above.
+Start the app with `.venv/bin/streamlit`, not plain `streamlit`, which may pick up another install (for example Anaconda's) and fail with import or version errors.
 
 ## Project structure
 

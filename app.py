@@ -195,7 +195,7 @@ def render_quiz():
             st.rerun()
         if st.session_state.history:
             st.subheader("This session")
-            st.dataframe(pd.DataFrame(st.session_state.history), hide_index=True, width="stretch")
+            st.dataframe(pd.DataFrame(st.session_state.history), hide_index=True)
         return
 
     items, idx = quiz["items"], quiz["idx"]
@@ -239,7 +239,7 @@ def render_quiz():
             quiz["submitted"] = False
             st.rerun()
 
-    if st.button("Quit quiz", type="tertiary"):
+    if st.button("Quit quiz"):
         st.session_state.quiz = None
         st.rerun()
 
@@ -276,7 +276,7 @@ def render_results(quiz):
     by_cat["accuracy %"] = (100 * by_cat["sum"] / by_cat["count"]).round(0).astype(int)
     st.subheader("By category")
     st.dataframe(by_cat.rename(columns={"sum": "correct", "count": "questions"}),
-                 hide_index=True, width="stretch")
+                 hide_index=True)
 
     wrong = df[~df["correct"]]
     if len(wrong):
